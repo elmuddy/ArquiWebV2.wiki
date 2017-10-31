@@ -14,3 +14,20 @@ _Actividades_: Las actividades son el conjunto de datos relacionados que compone
 _Sala_: Este elemento representa la ubicacion fisica en donde se realizaria una Actividad. Contiene un listado de actividades asociadas a esta , con el fin de evitar poseer mas de una Actividad en el mismo tiempo de ocupada.
 
 _Invitación_: Una invitación es la relación entre el usuario invitado y una actividad a la cual fue solicitado . Cada usuario contiene un listado donde almacena las invitaciones y le da el poder de gestionarlas para Aceptarlas o Rechazarlas.
+
+## Diagrama de relación de Servicios
+![diagrama de servicios](imagenes/Dservicios.png)
+
+Los servicios DAO poseen las funcionalidades asociadas a las Entidades con el respectivo nombre. En estas funcionalidades estan las consultas JPQL a la Base de Datos y el conjunto de normas que deben cumplirse para el funcionamiento de la aplicacion.
+
+## Servicios REST
+Por cada dupla de entidad-servicio se le asocia un servicio REST correspondiente para que el usuario pueda consumirlo, estos incluyen:
+
+*Usuario_REST : Se ocupa de todo lo relacionado con las consultas a Usuarios, creación, modificación y borrado del mismo. Todo esto ocurre bajo el @Path("/usuarios").
+
+*Calendario_REST: Se ocupa de todo lo relacionado con las consultas a Calendario, creación, modificación y borrado del mismo. Todo esto ocurre bajo el @Path("/calendarios").
+
+*Sala_REST: Se ocupa de todo lo relacionado con las consultas a Sala, creación, modificación y borrado del mismo.Todo esto ocurre bajo el @Path("/salas").
+
+*Actividad_REST: Se ocupa de todo lo relacionado con las consultas a Actividad, creación, modificación y borrado del mismo.Todo esto ocurre bajo el @Path("/actividades").
+
