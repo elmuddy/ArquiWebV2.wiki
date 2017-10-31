@@ -12,7 +12,7 @@ En este diagrama se muestra la relación que existe entre los paquetes de forma 
 * _Login_ : es donde esta todo lo relacionado con la autenticacion y validación de sesión de usuarios. 
 
 ## Diagrama de relacion de la Base de Datos 
-![diagrama de servicios](https://github.com/elmuddy/ArquiWebV2/blob/master/imagenes/BD.png)
+![diagrama de BD](https://github.com/elmuddy/ArquiWebV2/blob/master/imagenes/BD.png)
 
 ## Diagrama de relación de Entidades  
 
