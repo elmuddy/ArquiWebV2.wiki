@@ -1,19 +1,20 @@
 ## Diagrama de relación de paquetes
 En este diagrama se muestra la relación que existe entre los paquetes de forma general.
 
-![diagrama de entidades](https://github.com/elmuddy/ArquiWebV2/blob/master/imagenes/ddp.png)
+![diagrama de paquetes](https://github.com/elmuddy/ArquiWebV2/blob/master/imagenes/ddp.png)
 
+* _Entidades_ : es el contenedor de todas las Clases necesarias para la creación de objetos.
 
-* _Entidades _: es el contenedor de todas las Clases necesarias para la creación de objetos.
+* _Servicios_ : es donde estan los metodos asociados a las entidades y el EntityManagerFactory para la realización de consultas
 
-* _Servicios _: es donde estan los metodos asociados a las entidades y el EntityManagerFactory para la realización de consultas
+* _Servicios_REST_ : en el se encuentran todos las clases asociadas para que el usuario pueda consumir los servicios REST de la aplicación 
 
-* _Servicios_REST _: en el se encuentran todos las clases asociadas para que el usuario pueda consumir los servicios REST de la aplicación 
+* _Login_ : es donde esta todo lo relacionado con la autenticacion y validación de sesión de usuarios. 
 
-* _Login _: es donde esta todo lo relacionado con la autenticacion y validación de sesión de usuarios. 
+## Diagrama de relacion de la Base de Datos 
 
 ## Diagrama de relación de Entidades  
-![diagrama paquetes](https://github.com/elmuddy/ArquiWebV2/blob/master/imagenes/ERD.png)
+![diagrama entidades](https://github.com/elmuddy/ArquiWebV2/blob/master/imagenes/BD.png)
 
 * _Usuario_: Es la Entidad que administra y gestiona la aplicación .Es el encargado de crear ,modificar y eliminar las Actividades propias, asi como de agregarlas a alguno de sus Calendarios.Posee la funcionalidad de enviar las invitaciones y aceptar las invitaciones de otras Actividades, siempre y cuando no se superpongan con las que ya posee.
 
@@ -24,6 +25,8 @@ En este diagrama se muestra la relación que existe entre los paquetes de forma 
 * _Sala_: Este elemento representa la ubicacion fisica en donde se realizaria una Actividad. Contiene un listado de actividades asociadas a esta , con el fin de evitar poseer mas de una Actividad en el mismo tiempo de ocupada.
 
 * _Invitación_: Una invitación es la relación entre el usuario invitado y una actividad a la cual fue solicitado . Cada usuario contiene un listado donde almacena las invitaciones y le da el poder de gestionarlas para Aceptarlas o Rechazarlas.
+
+
 
 ## Diagrama de relación de Servicios
 ![diagrama de servicios](https://github.com/elmuddy/ArquiWebV2/blob/master/imagenes/Dservicios.png)
