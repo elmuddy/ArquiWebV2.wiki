@@ -23,11 +23,11 @@ Los servicios DAO poseen las funcionalidades asociadas a las Entidades con el re
 ## Servicios REST
 Por cada dupla de entidad-servicio se le asocia un servicio REST correspondiente para que el usuario pueda consumirlo, estos incluyen:
 
-*Usuario_REST : Se ocupa de todo lo relacionado con las consultas a Usuarios, creación, modificación y borrado del mismo. Todo esto ocurre bajo el @Path("/usuarios").
+* Usuario_REST : Se ocupa de todo lo relacionado con las consultas a Usuarios, creación, modificación y borrado del mismo. Todo esto ocurre bajo el @Path("/usuarios").
 
-*Calendario_REST: Se ocupa de todo lo relacionado con las consultas a Calendario, creación, modificación y borrado del mismo. Todo esto ocurre bajo el @Path("/calendarios").
+* Calendario_REST: Se ocupa de todo lo relacionado con las consultas a Calendario, creación, modificación y borrado del mismo. Todo esto ocurre bajo el @Path("/calendarios").
 
-*Sala_REST: Se ocupa de todo lo relacionado con las consultas a Sala, creación, modificación y borrado del mismo.Todo esto ocurre bajo el @Path("/salas").
+* Sala_REST: Se ocupa de todo lo relacionado con las consultas a Sala, creación, modificación y borrado del mismo.Todo esto ocurre bajo el @Path("/salas").
 
-*Actividad_REST: Se ocupa de todo lo relacionado con las consultas a Actividad, creación, modificación y borrado del mismo.Todo esto ocurre bajo el @Path("/actividades").
+* Actividad_REST: Se ocupa de todo lo relacionado con las consultas a Actividad, creación, modificación y borrado del mismo.Todo esto ocurre bajo el @Path("/actividades").
 
