@@ -1,13 +1,13 @@
-# Comportamiento -  getActividadesSobrepuestasUsuario()
+## Comportamiento -  getActividadesSuperpuestasUsuario()
 
-## Usuario
+### Usuario
 * getUsuario(idUsuario) = @Path("/{id}")
 
 Al momento de realizar una solicitud GET siguiendo el path usuario/id el sistema realiza estos pasos para retornar el Usuario poseedor de dicho ID:
 
 1 ![diagrama](imagenes\usuario getUsuario(id).png)
 
-## Actividad
+### Actividad
 * getActividadesSobrepuestasUsuario = @Path("/get_actividades_usuario_sobrepuestas")
 
 Al momento de realizar una solicitud GET  el sistema realiza estos pasos para retornar un listado de Actividades de Usuario que se superponen con dicha actividad:
