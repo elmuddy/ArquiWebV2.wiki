@@ -1,6 +1,7 @@
 ## Diagrama de relación de paquetes
 
-![diagrama de entidades](https://github.com/elmuddy/ArquiWebV2/blob/master/imagenes/diagramadepaquetes.png)
+![diagrama de entidades](https://github.com/elmuddy/ArquiWebV2/blob/master/imagenes/diagrama de paquetes.png)
+
 En este diagrama se muestra la relacion que existe entre los paquetes.
 
 ## Diagrama de relación de Entidades  
