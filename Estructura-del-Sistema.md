@@ -1,9 +1,10 @@
 ## Diagrama de relación de paquetes
 
-![diagrama paquetes](imagenes/ERD.png)
+![diagrama de entidades](https://github.com/elmuddy/ArquiWebV2/blob/master/imagenes/diagramadepaquetes.png)
+En este diagrama se muestra la relacion que existe entre los paquetes.
 
 ## Diagrama de relación de Entidades  
-![diagrama de entidades](imagenes/diagramadepaquetes.png)
+![diagrama paquetes](https://github.com/elmuddy/ArquiWebV2/blob/master/imagenes/ERD.png)
 
 * _Usuario_: Es la Entidad que administra y gestiona la aplicación .Es el encargado de crear ,modificar y eliminar las Actividades propias, asi como de agregarlas a alguno de sus Calendarios.Posee la funcionalidad de enviar las invitaciones y aceptar las invitaciones de otras Actividades, siempre y cuando no se superpongan con las que ya posee.
 
@@ -16,7 +17,7 @@
 * _Invitación_: Una invitación es la relación entre el usuario invitado y una actividad a la cual fue solicitado . Cada usuario contiene un listado donde almacena las invitaciones y le da el poder de gestionarlas para Aceptarlas o Rechazarlas.
 
 ## Diagrama de relación de Servicios
-![diagrama de servicios](imagenes/Dservicios.png)
+![diagrama de servicios](https://github.com/elmuddy/ArquiWebV2/blob/master/imagenes/Dservicios.png)
 
 Los servicios DAO poseen las funcionalidades asociadas a las Entidades con el respectivo nombre. En estas funcionalidades estan las consultas JPQL a la Base de Datos y el conjunto de normas que deben cumplirse para el funcionamiento de la aplicacion.
 
