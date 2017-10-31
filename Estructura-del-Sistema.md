@@ -12,9 +12,11 @@ En este diagrama se muestra la relación que existe entre los paquetes de forma 
 * _Login_ : es donde esta todo lo relacionado con la autenticacion y validación de sesión de usuarios. 
 
 ## Diagrama de relacion de la Base de Datos 
+![diagrama de servicios](https://github.com/elmuddy/ArquiWebV2/blob/master/imagenes/BD.png)
 
 ## Diagrama de relación de Entidades  
-![diagrama entidades](https://github.com/elmuddy/ArquiWebV2/blob/master/imagenes/BD.png)
+
+![diagrama entidades](https://github.com/elmuddy/ArquiWebV2/blob/master/imagenes/ERD.png)
 
 * _Usuario_: Es la Entidad que administra y gestiona la aplicación .Es el encargado de crear ,modificar y eliminar las Actividades propias, asi como de agregarlas a alguno de sus Calendarios.Posee la funcionalidad de enviar las invitaciones y aceptar las invitaciones de otras Actividades, siempre y cuando no se superpongan con las que ya posee.
 
